@@ -1,0 +1,6 @@
+{
+  "name": "Gerak Studio",
+  "description": "Studio motion graphic berbasis kode Three.js dan HTML Canvas dengan asisten AI, suara narasi gratis, audio prosedural, dan ekspor MP4 langsung di browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
